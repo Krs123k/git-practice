@@ -23,6 +23,7 @@ print(f"Average of {numbers} is {sum(numbers)/len(numbers)}")
 #List the square of a number
 squares = [x**2 for x in range(10)]
 print(f"Squares of numbers from 0 to 9: {squares}")
+#Calculate even numbers from 0 to 9
 evens = [x for x in range(10) if x % 2 == 0]
 print(f"Even numbers from 0 to 9: {evens}")
 # Dictionary comprehensions
