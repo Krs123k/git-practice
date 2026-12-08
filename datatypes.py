@@ -47,7 +47,7 @@ print(f"I have {len(items)} items: {', '.join(items)}")
 # Complex expressions
 x = 5
 print(f"x squared is {x**2}, x cubed is {x**3}")
-# Circle calculations
+# Circle calculations and results
 radius = 5
 pi = 3.14159
 area = pi * radius ** 2
