@@ -20,6 +20,7 @@ numbers = [1, 2, 3, 4, 5]
 print(f"The sum of {numbers} is {sum(numbers)}.")
 print(f"Average of {numbers} is {sum(numbers)/len(numbers)}")
 #List comprehensions
+#List the square of a number
 squares = [x**2 for x in range(10)]
 print(f"Squares of numbers from 0 to 9: {squares}")
 evens = [x for x in range(10) if x % 2 == 0]
